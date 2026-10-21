@@ -1,0 +1,6 @@
+interface:
+  display_name: "Lead"
+  short_description: "The user explicitly invokes lead to set, reset, sustain, or inspect who supplies the default judgment and next move for unresolved conversation decisions"
+  default_prompt: "Use og:lead when the user explicitly invokes lead to set, reset, sustain, or inspect who supplies the default judgment and next move for unresolved conversation decisions."
+policy:
+  allow_implicit_invocation: false
